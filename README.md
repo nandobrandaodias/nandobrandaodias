@@ -1,7 +1,10 @@
 ## Olá, eu sou o Nando
-- 🌱 Atualmente Estudando: Object Storages e Ux Design
-- 🫡 Trabalhando como Desenvolvedor em: NextCode
-- 💾 Projeto Pessoal Atual: QuickAttack
+- 🫡 Software Engineer
+- 💾 Projetos Atuais:
+    - Ajunta
+    - BatePonto
+    - Astromatch
+    - QuickAttack
 
 ### Tecnologias já utilizadas em projetos!
 <div style="display: inline_block">
